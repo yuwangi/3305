@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8207:8207"
+    volumes:
+      - daemon-data:/app
+    restart: always
+
+volumes:
+  daemon-data:
